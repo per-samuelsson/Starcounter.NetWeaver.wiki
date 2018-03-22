@@ -7,3 +7,6 @@ https://github.com/dotnet/core-setup/issues/1926
 ## These
 https://github.com/xunit/xunit/issues/1600
 https://github.com/xunit/xunit/blob/master/src/common/AssemblyResolution/Microsoft.Extensions.DependencyModel/Resolution/AppBaseCompilationAssemblyResolver.cs
+
+## And more
+http://proemmer.azurewebsites.net/2016/10/06/create-and-load-code-at-runtime-in-dotnet-core/
