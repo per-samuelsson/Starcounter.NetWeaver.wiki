@@ -10,3 +10,6 @@ https://github.com/xunit/xunit/blob/master/src/common/AssemblyResolution/Microso
 
 ## And more
 http://proemmer.azurewebsites.net/2016/10/06/create-and-load-code-at-runtime-in-dotnet-core/
+
+## And this
+https://github.com/dotnet/coreclr/blob/master/Documentation/design-docs/assemblyloadcontext.md
